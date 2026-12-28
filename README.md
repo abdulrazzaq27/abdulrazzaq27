@@ -1,38 +1,56 @@
+
 # Abdul Razzaq
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdulrazzaq27/GitCube/main/assets/abdulrazzaq27-dark.gif">
-  <img align="right" src="https://raw.githubusercontent.com/abdulrazzaq27/GitCube/main/assets/abdulrazzaq27.gif" width="280" alt="My GitHub contribution activity as an animated Rubik's Cube">
-</picture>
+**Full-Stack Software Engineer | Applied AI Developer**
 
-<br><br>
+I'm a software developer based in Hyderabad, India, building
+full-stack applications, conversational AI systems, intelligent
+automation, and developer tools.
 
-<strong>Full-Stack Developer &amp; AI Engineer</strong>
-
-I build full-stack applications and AI-powered tools that simplify everyday workflows.
-
-I turn complex ideas into simple, intuitive, and scalable products.  
-Currently exploring AI engineering, scalable systems, and developer tools.
-
-
-<br clear="all">
+Currently pursuing a B.Tech in Computer Science and Engineering
+at Muffakham Jah College of Engineering and Technology,
+affiliated with Osmania University.
 
 ## Featured Projects
 
-### SPARK — AI-powered finance platform
+### Docent — AI-Powered Clinical Simulation Platform
+A clinical training platform featuring real-time conversational
+voice AI, virtual patients, structured assessments, bilingual
+interactions, and evidence-linked feedback.
 
-Built a finance platform with expense tracking through Telegram and WhatsApp, OCR-based receipt extraction, duplicate detection, and dashboards for monitoring spending, burn rate, and runway.
+**Stack:** Next.js, TypeScript, Gemini Live, PostgreSQL
+
+### SPARK — Intelligent Finance Automation
+An AI-powered financial management platform with automated
+expense tracking, OCR-based receipt extraction, duplicate
+detection, semantic search, and financial analytics.
+
+**Stack:** React, Node.js, Python, PostgreSQL, pgvector, Docker
+
+### GitCube — Developer Visualization Tool
+An animated 3D visualization of GitHub contribution activity,
+transforming developer activity into a Rubik's Cube.
 
 ### Restaurant Management System
+A full-stack restaurant management application featuring
+role-based access control, order management, and real-time
+updates using WebSockets.
 
-Built a MERN application for managing restaurant orders, with role-based access for admins, waiters, and customers, and real-time order updates using Socket.IO.
+**Stack:** React, Node.js, Express, MongoDB, Socket.IO
 
-## Tech Stack
+## Technical Expertise
 
-**Web:** JavaScript, TypeScript, React, Node.js, Express  
-**AI & Data:** Python, FastAPI, PaddleOCR, PostgreSQL, MongoDB  
-**Tools:** Git, Docker, AWS
+- Languages: TypeScript, JavaScript, Python, C++, C
+- Frontend: React, Next.js, Tailwind CSS
+- Backend: Node.js, Express, REST APIs, WebSockets
+- Databases: PostgreSQL, MongoDB, pgvector
+- Applied AI: Conversational AI, RAG, OCR, LLM Integration
+- Infrastructure: Docker, AWS, GitHub Actions, CI/CD
+- Testing: Vitest, Jest, Playwright
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/abdulrazzaq27) · [Email](mailto:arrazzaq7860@gmail.com)
+- [Portfolio](https://abdulrazzaq27.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/abdulrazzaq27/)
+- [LeetCode](https://leetcode.com/u/abdulrazzaq27/)
+- [GitHub](https://github.com/abdulrazzaq27)
